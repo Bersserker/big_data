@@ -1,0 +1,40 @@
+# Python: virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.ipython/
+
+# Downloaded datasets and generated results
+/data/
+/output/
+/outputs/
+/results/
+
+# Spark local runtime files
+/spark-warehouse/
+/metastore_db/
+/derby.log
+/artifacts/
+*.log
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.aws/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
