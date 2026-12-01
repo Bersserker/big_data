@@ -15,6 +15,7 @@ __pycache__/
 
 # Downloaded datasets and generated results
 /data/
+/data_output/
 /output/
 /outputs/
 /results/
